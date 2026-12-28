@@ -1,0 +1,29 @@
+<svg width="1000" height="84" viewBox="0 0 1000 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="75%" stop-color="#ff00a0"/>
+      <stop offset="100%" stop-color="#ff00a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1000" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070913"/>
+      <stop offset="50%" stop-color="#0d1124"/>
+      <stop offset="100%" stop-color="#120924"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    .glow { animation: glowPulse 3s ease-in-out infinite; }
+  </style>
+  <rect x="2" y="2" width="996" height="80" rx="14" fill="url(#fBg)" stroke="url(#fGrad)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="120" y="14" width="760" height="2" fill="url(#fGrad)" class="glow"/>
+  <text x="500" y="45" text-anchor="middle" class="mono" font-size="13.5" fill="#e2e8f0">
+    <tspan fill="#00f5ff">[</tspan> END OF TRANSMISSION <tspan fill="#00f5ff">]</tspan>  •  Built with ☕ &amp; Python by <tspan fill="#ff66b2" font-weight="600">Ali Khorshidi</tspan>
+  </text>
+  <text x="500" y="66" text-anchor="middle" class="mono" font-size="11" fill="#64748b" letter-spacing="2">
+    STAR A REPO IF SOMETHING INSPIRED YOU ★ OPEN FOR AI &amp; SOFTWARE COLLABORATIONS
+  </text>
+</svg>
